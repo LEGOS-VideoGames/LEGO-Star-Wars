@@ -1,0 +1,49 @@
+body {
+    background-color: lightgrey;
+}
+
+h2 {
+    color: green;
+    font-size: 2em;
+}
+
+p {
+    font-size: 1.5em;
+}
+
+h1 {
+  font-family: "Playfair Display", serif;
+  font-size: 5em;
+  background: linear-gradient(to left, #bdc3c7, #2c3e50);
+  text-shadow: 6px 6px 0px #cbb4d4;
+}
+
+a {
+    font-size: 0.85em;
+}
+
+.demo-border {
+    border: 2px dotted lightgrey;
+}
+
+img:hover {
+    opacity: 0.5;
+}
+
+a:hover {
+    color:blue;
+}
+
+img {
+    border-radius: 10px;
+    box-shadow: 6px 6px 0px skyblue;
+}
+
+div {
+    border-radius: 10px;
+}
+
+li {
+    font-size: 1.27em;
+}
+
